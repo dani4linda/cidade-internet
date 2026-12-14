@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Área do cliente | Cidade Internet</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="pagina-area">
+  <header class="cabecalho cabecalho-area">
+    <a class="marca" href="/"><span>CIDADE <strong>INTERNET</strong><small>ÁREA DO CLIENTE</small></span></a>
+    <a class="link-simples" href="/">← Voltar ao início</a>
+  </header>
+  <main class="area-layout">
+    <section class="area-intro">
+      <span class="etiqueta">ATENDIMENTO</span>
+      <h1>Estamos aqui para <em>conectar você.</em></h1>
+      <p>Envie sua solicitação e guarde o protocolo para consultar o andamento depois.</p>
+      <div class="area-destaque"><strong>Como funciona?</strong><span>Preencha seus dados, escolha o serviço e envie. A solicitação ficará registrada neste portal demonstrativo.</span></div>
+    </section>
+    <section class="painel-form">
+      <h2>Solicitar atendimento</h2>
+      <form id="formSolicitacao">
+        <label>Nome completo<input name="nome" required maxlength="80" placeholder="Seu nome"></label>
+        <label>E-mail<input name="email" type="email" required maxlength="120" placeholder="seuemail@exemplo.com"></label>
+        <label>Telefone / WhatsApp<input name="telefone" required maxlength="30" placeholder="(66) 99999-9999"></label>
+        <label>Serviço de interesse<select name="servico" required><option value="">Selecione uma opção</option><option>Internet residencial</option><option>Internet empresarial</option><option>Internet rural por fibra</option><option>Internet rural via rádio</option><option>Link dedicado</option></select></label>
+        <label>Mensagem (opcional)<textarea name="mensagem" rows="3" maxlength="400" placeholder="Informe seu bairro ou endereço para consulta de cobertura"></textarea></label>
+        <button class="botao botao-escuro botao-cheio" type="submit">Enviar solicitação</button>
+      </form>
+      <div id="resultadoSolicitacao" class="mensagem" aria-live="polite"></div>
+    </section>
+    <section class="painel-form painel-consulta">
+      <h2>Consultar solicitação</h2>
+      <p>Use o protocolo recebido e o mesmo e-mail informado no pedido.</p>
+      <form id="formConsulta">
+        <label>Protocolo<input name="protocolo" required placeholder="CI-123456"></label>
+        <label>E-mail<input name="email" type="email" required placeholder="seuemail@exemplo.com"></label>
+        <button class="botao botao-claro botao-cheio" type="submit">Consultar andamento</button>
+      </form>
+      <div id="resultadoConsulta" class="mensagem" aria-live="polite"></div>
+    </section>
+  </main>
+  <footer class="rodape rodape-simples"><span>Portal acadêmico demonstrativo inspirado na Cidade Internet.</span><a href="https://www.cidadei.com.br/" target="_blank" rel="noopener">Site oficial ↗</a></footer>
+  <script src="/js/cliente.js"></script>
+</body>
+</html>

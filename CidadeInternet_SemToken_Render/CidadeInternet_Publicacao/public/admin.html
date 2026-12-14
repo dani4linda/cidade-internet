@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Área administrativa | Cidade Internet</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="pagina-area pagina-admin">
+  <header class="cabecalho cabecalho-area">
+    <a class="marca" href="/"><span>CIDADE <strong>INTERNET</strong><small>PAINEL ADMINISTRATIVO</small></span></a>
+    <a class="link-simples" href="/">← Voltar ao início</a>
+  </header>
+  <main class="admin-layout">
+    <section class="area-intro">
+      <span class="etiqueta">ACESSO RESTRITO</span>
+      <h1>Painel de <em>atendimento.</em></h1>
+      <p>Área demonstrativa para consultar solicitações e atualizar o andamento de cada pedido.</p>
+    </section>
+    <section class="painel-form" id="painelLogin">
+      <h2>Entrar como administrador</h2>
+      <form id="formLoginAdmin">
+        <label>Usuário<input name="usuario" required autocomplete="username" placeholder="Usuário administrativo"></label>
+        <label>Senha<input name="senha" type="password" required autocomplete="current-password" placeholder="Sua senha"></label>
+        <button class="botao botao-escuro botao-cheio" type="submit">Entrar no painel</button>
+      </form>
+      <div id="mensagemAdmin" class="mensagem" aria-live="polite"></div>
+    </section>
+    <section class="painel-admin" id="painelSolicitacoes" hidden>
+      <div class="painel-admin-topo"><div><span class="etiqueta">GESTÃO DE PEDIDOS</span><h2>Solicitações recebidas</h2></div><button class="botao botao-claro" id="botaoSair" type="button">Sair</button></div>
+      <div id="listaSolicitacoes" class="lista-solicitacoes"><p>Carregando solicitações...</p></div>
+    </section>
+  </main>
+  <footer class="rodape rodape-simples"><span>Acesso para demonstração escolar. Não é o sistema interno da empresa.</span></footer>
+  <script src="/js/admin.js"></script>
+</body>
+</html>
